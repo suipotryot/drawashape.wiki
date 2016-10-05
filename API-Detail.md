@@ -10,7 +10,7 @@
 * OK **Scene.setColor(color: hex) : void** -> Détermine la couleur des shapes futurs.
 * OK **Scene.setDrawType(type: str) : void** -> Détermine le type des shapes futurs ("rect", "line")
 * OK **Scene.getSelection() : Shape[]** -> Retourne un tableau contenant tous les shapes sélectionnés dans la zone.
-* **Scene.getSelectionByParams(param: {}) : Shape[]** -> Retourne un tableau contenant les shapes sélectionnés répondant aux paramètres passés (color, type, ...).
+* OK **Scene.getSelectionByParams(param: {}) : Shape[]** -> Retourne un tableau contenant les shapes sélectionnés répondant aux paramètres passés (color, type, ...).
 * **Scene.setSelectionDimension({stroke: float, height: float, up: float}) : void** -> Détermine l'épaisseur/la hauteur/la distance au sol des shapes selectionnés.
 * **Scene.setSelection({stroke: float, height: float, up: float}) : void** -> Détermine l'épaisseur/la hauteur/la distance au sol des shapes futurs.
 * **Scene.setScale(val: float) : void** -> Détermine la valeur de l'échalle associée au shape d'échelle.
