@@ -11,7 +11,8 @@
 * OK **Scene.setDrawType(type: str) : void** -> Détermine le type des shapes futurs ("rect", "line")
 * OK **Scene.getSelection() : Shape[]** -> Retourne un tableau contenant tous les shapes sélectionnés dans la zone.
 * **Scene.getSelectionByParams(param: {}) : Shape[]** -> Retourne un tableau contenant les shapes sélectionnés répondant aux paramètres passés (color, type, ...).
-* **Scene.setSelectionDimension({stroke: float, height: float, up: float}) : void** -> Détermine l'épaisseur/la hauteur/la distance au sol des tracés selectionnés.
+* **Scene.setSelectionDimension({stroke: float, height: float, up: float}) : void** -> Détermine l'épaisseur/la hauteur/la distance au sol des shapes selectionnés.
+* **Scene.setSelection({stroke: float, height: float, up: float}) : void** -> Détermine l'épaisseur/la hauteur/la distance au sol des shapes futurs.
 * **Scene.setScale(val: float) : void** -> Détermine la valeur de l'échalle associée au shape d'échelle.
 * OK **Scene.selectAll(param: {}) : void** -> Sélectionne tous les shapes de la Scene (mais pas l'échelle). Si un param est donnée, sélectionne uniquement les shapes répondant à ce paramètre.
 * OK **Scene.deleteSelection() : int** -> Supprime les shapes selectionnés, retourne le nombre de shapes supprimés de la sorte.
