@@ -11,8 +11,8 @@
 * **Scene.getSelection() : Shape[]** -> Retourne un tableau contenant tous les tracés sélectionnés dans la zone.
 * OK **Scene.setDimension({stroke: float, height: float, up: float}, color=false : str) : void** -> Détermine l'épaisseur/la hauteur/la distance au sol des tracés futurs. Si une couleur est passée en paramètre, redimensionne en plus toutes les épaisseurs/hauteurs/distances au sol des traits de la couleur donnée.
 * **Scene.setScale(val: float) : void** -> Détermine la valeur de l'échalle associée au shape d'échelle.
-* **Scene.selectAll(color=false : str) : void** -> Sélectionne tous les shapes de la Scene (mais pas l'échelle). Si une couleur est donnée, sélectionne uniquement les shapes de la couleur.
-* **Scene.deleteSelection() : int** -> Supprime les shapes selectionnés, retourne le nombre de shapes supprimés de la sorte.
+* OK **Scene.selectAll(color=false : str) : void** -> Sélectionne tous les shapes de la Scene (mais pas l'échelle). Si une couleur est donnée, sélectionne uniquement les shapes de la couleur.
+* OK **Scene.deleteSelection() : int** -> Supprime les shapes selectionnés, retourne le nombre de shapes supprimés de la sorte.
 * **Scene.toJSON() : json** -> Retourne l'export JSON de la Scene.
 * **Scene.loadJSON(json:json) : void** -> Charge et trace les shapes du json passé en paramètre.
 
