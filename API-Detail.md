@@ -6,7 +6,7 @@
 ### Actions sur la Scene
 * OK **Scene.draw2Din($el: DOM)** Affiche la DrawZone2D de la Scene dans l'élément $el donné. 
 * OK **Scene.draw3Din($el: DOM)** Affiche la DrawZone3D de la Scene dans l'élément $el donné.
-* **Scene.setSelectionColor(color: hex) : void** -> Change la couleur des shapes sélectionnés.
+* OK **Scene.setSelectionColor(color: hex) : void** -> Change la couleur des shapes sélectionnés.
 * OK **Scene.setColor(color: hex) : void** -> Détermine la couleur des shapes futurs.
 * OK **Scene.setDrawType(type: str) : void** -> Détermine le type des shapes futurs ("rect", "line")
 * OK **Scene.getSelection() : Shape[]** -> Retourne un tableau contenant tous les shapes sélectionnés dans la zone.
