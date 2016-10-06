@@ -22,3 +22,4 @@
 ### Evenements de la Scene
 * **shapeadded** -> lancé lorsqu'un shape a été tracé. **event.shape** contient le shape en question.
 * **shapeupdated** -> lancé lorsqu'un shape a été redimensionné. **event.shape** contient le shape en question.
+* **scaleupdated** -> lancé lorsque le shape de l'échelle a été redimensionné.
